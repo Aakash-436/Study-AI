@@ -1,0 +1,13 @@
+LLM Fundamentals
+
+Tokenization splits text into smaller units called tokens. A tokenizer maps each token to a numerical ID.
+
+A transformer uses self-attention to weigh relationships between tokens in a sequence.
+
+Temperature controls the randomness of token sampling. Lower temperature usually produces more predictable text.
+
+Context window means the maximum number of tokens a language model can process in one request.
+
+Instruction tuning trains a pretrained model on examples of instructions and desired responses.
+
+An embedding represents text as a numerical vector that can capture semantic similarity.

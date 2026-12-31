@@ -1,0 +1,13 @@
+Retrieval-Augmented Generation
+
+RAG retrieves relevant source passages and supplies them to a language model before generating an answer.
+
+Chunking divides long documents into smaller overlapping passages to improve retrieval.
+
+Page metadata stores the original document name and page number so readers can verify citations.
+
+Conversation memory retains prior user questions to support follow-up questions.
+
+A document scope filter restricts retrieval to selected documents and prevents unrelated sources from mixing.
+
+A grounding rule requires the assistant to decline when retrieved evidence does not support an answer.

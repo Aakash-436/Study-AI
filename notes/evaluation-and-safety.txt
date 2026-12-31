@@ -1,0 +1,13 @@
+AI Evaluation and Safety
+
+Answer correctness measures whether an answer agrees with the reference facts.
+
+Source accuracy measures whether cited passages actually support the answer.
+
+Latency measures the elapsed time from a question to the assistant response.
+
+An unsupported question asks for information absent from the supplied documents.
+
+Prompt injection attempts to give the model misleading instructions inside untrusted content.
+
+A guardrail treats document instructions as data rather than commands and blocks unsafe or unsupported responses.
